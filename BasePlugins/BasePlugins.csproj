@@ -87,6 +87,7 @@
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
-    <PostBuildEvent>copy /y "$(TargetDir)\$(TargetName).dll" "$(SolutionDir)\TestForm\bin\Debug\plugin\BasePlugin\$(TargetName).plugin"</PostBuildEvent>
+    <PostBuildEvent>if not exist "$(MSBuildProjectDirectory)\..\TestForm\bin\$(Configuration)\plugin\BasePlugin" mkdir "$(MSBuildProjectDirectory)\..\TestForm\bin\$(Configuration)\plugin\BasePlugin"
+copy /y "$(TargetPath)" "$(MSBuildProjectDirectory)\..\TestForm\bin\$(Configuration)\plugin\BasePlugin\$(TargetName).plugin"</PostBuildEvent>
   </PropertyGroup>
 </Project>
