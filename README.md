@@ -35,3 +35,4 @@ BaseComponent.dll의 상업적 이용은 허락이 필요없습니다. ^^(상업
 
 <img width="1031" height="551" alt="image" src="https://github.com/user-attachments/assets/9d8b6298-78fd-435f-a798-14479f729765" />
 
+<img width="1518" height="684" alt="image" src="https://github.com/user-attachments/assets/ac0ff777-eed6-4800-be5f-acb2e9f181a5" />
